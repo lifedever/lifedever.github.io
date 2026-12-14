@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>页面不存在 · lifedever</title>
+<script>
+  // GitHub Pages 的项目路径区分大小写（官网在 /NetTick/，/nettick/ 是 404）。
+  // 找不到的地址先按项目名不分大小写地查一遍，查到就跳到正确的写法，子路径、查询参数、# 都保留。
+  // 新开 Pages 的项目名带大写字母时，在这里加一行（键是小写）。
+  (function () {
+    var sites = {
+    "angle": "angle",
+    "antu-wap": "antu-wap",
+    "base-mvc": "base-mvc",
+    "claude-rules": "claude-rules",
+    "cronpilot": "CronPilot",
+    "dev-flow-kit": "dev-flow-kit",
+    "echarts-example": "echarts-example",
+    "filelens": "FileLens",
+    "freechatgpt": "FreeChatGPT",
+    "gefangshuai.github.com": "gefangshuai.github.com",
+    "gefangshuai.github.io": "gefangshuai.github.io",
+    "health-tick-release": "health-tick-release",
+    "inspinia": "inspinia",
+    "jquery-wincn-utils": "jquery-wincn-utils",
+    "markify": "markify",
+    "nettick": "NetTick",
+    "opensource": "opensource",
+    "paperbox": "paperbox",
+    "pastememo": "PasteMemo",
+    "pocketdesk": "PocketDesk",
+    "shotmemo": "ShotMemo",
+    "softease": "softease",
+    "tabflick": "TabFlick",
+    "tasktick": "TaskTick",
+    "triangle-generator": "triangle-generator",
+    "vite-vue3-antdv-starter": "vite-vue3-antdv-starter",
+    "vue-demo": "vue-demo",
+    "vue-jinjingzheng": "vue-jinjingzheng",
+    "vue-quill-editor": "vue-quill-editor",
+    "vue-smart-popover": "vue-smart-popover"
+    };
+    var parts = location.pathname.split('/');
+    var first = parts[1] || '';
+    var name;
+    try { name = sites[decodeURIComponent(first).toLowerCase()]; } catch (e) { return; }
+    if (name && name !== first) {
+      parts[1] = name;
+      location.replace(parts.join('/') + location.search + location.hash);
+    }
+  })();
+</script>
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: #0c0f14; color: #e4e4e8; text-align: center;
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  }
+  h1 { margin: 0 0 8px; font-size: 22px; font-weight: 600; }
+  p { margin: 0; color: #9096a4; font-size: 14px; }
+  a { display: inline-block; margin-top: 22px; color: #e2b96f; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+  <main>
+    <h1>页面不存在</h1>
+    <p>Page not found</p>
+    <a href="https://www.lifedever.com/">返回 lifedever.com</a>
+  </main>
+</body>
+</html>
