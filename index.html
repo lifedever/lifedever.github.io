@@ -980,6 +980,11 @@ html.light .theme-icon-sun { display: block; }
   background: rgba(7, 193, 96, 0.1);
 }
 
+.proj-badge-featured {
+  color: #231b0e;
+  background: #e2b96f;
+}
+
 .proj-badge-beta {
   color: #a78bfa;
   background: rgba(167, 139, 250, 0.1);
@@ -1204,6 +1209,7 @@ html.light .theme-icon-sun { display: block; }
   .hero-links a { padding: 10px 16px; font-size: 13px; }
   .pay-grid { grid-template-columns: 1fr; max-width: 280px; margin: 0 auto; }
   .proj-grid { grid-template-columns: 1fr 1fr; }
+  .proj-top { flex-wrap: wrap; row-gap: 4px; }
   .divider { padding: 0 20px; }
   .top-controls { top: 12px; right: 12px; }
 }
@@ -1283,7 +1289,7 @@ html.light .theme-icon-sun { display: block; }
         <div class="app-featured-info">
           <div class="app-featured-top">
             <span class="app-featured-name">PouchDesk</span>
-            <span class="proj-badge proj-badge-beta" data-zh="测试版" data-en="Beta" data-ja="ベータ版" data-ko="베타">测试版</span>
+            <span class="proj-badge proj-badge-featured" data-zh="推荐" data-en="Featured" data-ja="おすすめ" data-ko="추천">推荐</span>
           </div>
           <div class="proj-platform">Mac · Windows · iPhone · iPad</div>
         </div>
@@ -1295,27 +1301,6 @@ html.light .theme-icon-sun { display: block; }
           <span data-zh="窗口聚焦" data-en="Window Focus" data-ja="ウインドウにフォーカス" data-ko="창 집중 모드">窗口聚焦</span>
           <span data-zh="远程终端" data-en="Remote Terminal" data-ja="リモートターミナル" data-ko="원격 터미널">远程终端</span>
           <span data-zh="文件互传" data-en="File Transfer" data-ja="ファイル転送" data-ko="파일 전송">文件互传</span>
-        </div>
-      </div>
-    </a>
-    <a class="app-featured" href="https://www.lifedever.com/markify/" target="_blank" style="animation-delay:0.34s">
-      <div class="app-featured-left">
-        <img class="app-featured-icon" src="https://www.lifedever.com/markify/assets/favicon-256.png" alt="Markify">
-        <div class="app-featured-info">
-          <div class="app-featured-top">
-            <span class="app-featured-name">Markify</span>
-            <span class="proj-badge proj-badge-pro" data-zh="付费" data-en="Paid" data-ja="有料" data-ko="유료">付费</span>
-          </div>
-          <div class="proj-platform">macOS · Windows</div>
-        </div>
-      </div>
-      <div class="app-featured-right">
-        <p class="app-featured-desc" data-zh="Word / Excel / PPT / PDF / HTML / 图片，一键转成干净规范的 Markdown。纯本地处理，文件不上传，隐私无忧。" data-en="Convert Word, Excel, PPT, PDF, HTML and images into clean, standard Markdown in one click. 100% local — your files never leave your device." data-ja="Word / Excel / PPT / PDF / HTML / 画像をワンクリックでクリーンな Markdown に変換。完全ローカル処理でファイルは外部に送信されません。" data-ko="Word / Excel / PPT / PDF / HTML / 이미지를 클릭 한 번으로 깔끔한 Markdown으로 변환. 완전 로컬 처리로 파일이 외부로 전송되지 않습니다.">Word / Excel / PPT / PDF / HTML / 图片，一键转成干净规范的 Markdown。纯本地处理，文件不上传，隐私无忧。</p>
-        <div class="app-featured-tags">
-          <span data-zh="一键转换" data-en="One-Click" data-ja="ワンクリック変換" data-ko="원클릭 변환">一键转换</span>
-          <span data-zh="纯本地处理" data-en="100% Local" data-ja="完全ローカル" data-ko="완전 로컬">纯本地处理</span>
-          <span data-zh="实时预览" data-en="Live Preview" data-ja="リアルタイムプレビュー" data-ko="실시간 미리보기">实时预览</span>
-          <span data-zh="批量处理" data-en="Batch" data-ja="バッチ処理" data-ko="일괄 처리">批量处理</span>
         </div>
       </div>
     </a>
@@ -1344,12 +1329,23 @@ html.light .theme-icon-sun { display: block; }
 
   <div class="divider"><span class="divider-dot"></span></div>
 
-  <!-- OPEN SOURCE -->
+  <!-- MORE PROJECTS -->
   <section class="projects-sec" id="opensource">
     <div class="sec-head">
-      <span class="sec-label" data-zh="开源项目" data-en="Open Source" data-ja="オープンソース" data-ko="오픈소스">开源项目</span>
+      <span class="sec-label" data-zh="更多项目" data-en="More Projects" data-ja="その他のプロジェクト" data-ko="다른 프로젝트">更多项目</span>
     </div>
     <div class="proj-grid">
+      <a class="proj-item" href="https://www.lifedever.com/markify/" target="_blank">
+        <img class="proj-icon" src="https://www.lifedever.com/markify/assets/favicon-256.png" width="56" height="56" alt="">
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-name">Markify</span>
+            <span class="proj-badge proj-badge-pro" data-zh="付费" data-en="Paid" data-ja="有料" data-ko="유료">付费</span>
+          </div>
+          <div class="proj-desc" data-zh="在本地将文档、网页和图片转为 Markdown" data-en="Convert documents, web pages and images to Markdown locally" data-ja="文書、Web ページ、画像を端末上で Markdown に変換" data-ko="기기에서 문서, 웹 페이지, 이미지를 Markdown으로 변환">在本地将文档、网页和图片转为 Markdown</div>
+          <div class="proj-platform">macOS · Windows</div>
+        </div>
+      </a>
       <a class="proj-item" href="https://github.com/lifedever/NetTick" target="_blank">
         <img class="proj-icon" src="https://cdn.jsdelivr.net/gh/lifedever/NetTick@main/assets/appicon.svg" alt="NetTick">
         <div class="proj-body">
@@ -1787,16 +1783,15 @@ document.addEventListener('click', e => {
 });
 
 // Live star counts with localStorage cache
-// 顺序必须和 #opensource 里 .proj-item 的 DOM 顺序严格一致 —— 下面按索引配对。
-// 增删卡片或调整顺序时，这个数组要同步改，否则每张卡片会显示相邻项目的 star 数。
+// 仅按网格中 .proj-star 的顺序配对，跳过不显示星数的应用。
 const repos = ['NetTick','VoiceTap','TabFlick','claude-rules','TaskTick','health-tick-release','smart-cleaner','CronPilot','ai-commit','skills-plugin','file-lens'];
-const items = document.querySelectorAll('#opensource .proj-item');
+const stars = document.querySelectorAll('#opensource .proj-star');
 const starCache = JSON.parse(localStorage.getItem('starCache') || '{}');
 
 // Apply cached values first
 repos.forEach((r, i) => {
-  if (starCache[r] !== undefined && items[i])
-    items[i].querySelector('.proj-star').innerHTML = '&#9733; ' + starCache[r];
+  if (starCache[r] !== undefined && stars[i])
+    stars[i].textContent = '★ ' + starCache[r];
 });
 
 // Then fetch fresh data
@@ -1804,8 +1799,8 @@ repos.forEach((r, i) => {
   fetch('https://api.github.com/repos/lifedever/' + r)
     .then(res => res.json())
     .then(d => {
-      if (d.stargazers_count !== undefined && items[i]) {
-        items[i].querySelector('.proj-star').innerHTML = '&#9733; ' + d.stargazers_count;
+      if (d.stargazers_count !== undefined && stars[i]) {
+        stars[i].textContent = '★ ' + d.stargazers_count;
         starCache[r] = d.stargazers_count;
         localStorage.setItem('starCache', JSON.stringify(starCache));
       }
