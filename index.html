@@ -6,10 +6,23 @@
 <title>Lifedever - 赞助独立开发者 | Support Indie Developer</title>
 <meta name="description" content="赞助 Lifedever 的开源项目与独立开发工作。Support Lifedever's open source projects and indie development.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="preconnect" href="https://fonts.loli.net">
-<link rel="preconnect" href="https://gstatic.loli.net" crossorigin>
-<link href="https://fonts.loli.net/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face {
+  font-family: 'Outfit';
+  src: url('fonts/outfit.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('fonts/cormorant-garamond.woff2') format('woff2');
+  font-weight: 300 700;
+  font-display: swap;
+}
+
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
 :root {
@@ -429,6 +442,7 @@ html.light .theme-icon-sun { display: block; }
 }
 
 .pay-card img {
+  height: auto;
   width: 100%;
   max-width: 180px;
   border-radius: 8px;
@@ -792,6 +806,7 @@ html.light .theme-icon-sun { display: block; }
 }
 
 .wechat-promo-qr-frame img {
+  height: auto;
   width: 100%;
   display: block;
   border-radius: 6px;
@@ -1096,6 +1111,15 @@ html.light .theme-icon-sun { display: block; }
   padding-left: 40px;
 }
 
+.app-featured-headline {
+  display: block;
+  font-size: 17px;
+  line-height: 1.45;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
 .app-featured-desc {
   font-size: 14px;
   color: var(--text-2);
@@ -1238,8 +1262,6 @@ html.light .theme-icon-sun { display: block; }
 .pay-card:nth-child(2) { animation-delay: 0.65s; }
 .pay-card:nth-child(3) { animation-delay: 0.75s; }
 </style>
-  <script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script>
-  <script>LA.init({id:"3PObbGGP6dQS2ByX",ck:"3PObbGGP6dQS2ByX",autoTrack:true})</script>
 </head>
 <body>
 <div class="page">
@@ -1285,7 +1307,7 @@ html.light .theme-icon-sun { display: block; }
     </div>
     <a class="app-featured" href="https://www.lifedever.com/PouchDesk/" target="_blank" style="animation-delay:0.28s">
       <div class="app-featured-left">
-        <img class="app-featured-icon" src="https://www.lifedever.com/PouchDesk/assets/icon-256.png" width="72" height="72" alt="">
+        <img class="app-featured-icon" src="images/apps/pouchdesk.png" width="72" height="72" alt="">
         <div class="app-featured-info">
           <div class="app-featured-top">
             <span class="app-featured-name">PouchDesk</span>
@@ -1295,7 +1317,8 @@ html.light .theme-icon-sun { display: block; }
         </div>
       </div>
       <div class="app-featured-right">
-        <p class="app-featured-desc" data-zh="用 iPhone 或 iPad 远程操作 Mac 和 Windows 电脑。可以只看一个窗口，也能直接打开终端、收发文件。" data-en="Control your Mac or Windows PC from an iPhone or iPad. Focus on a single window, open a terminal or transfer files." data-ja="iPhone や iPad から Mac や Windows PC をリモート操作。ウインドウを一つだけ表示したり、ターミナルを開いたり、ファイルを送受信したりできます。" data-ko="iPhone이나 iPad에서 Mac 또는 Windows PC를 원격으로 제어하세요. 창 하나만 띄우거나 터미널을 열고 파일을 주고받을 수 있습니다.">用 iPhone 或 iPad 远程操作 Mac 和 Windows 电脑。可以只看一个窗口，也能直接打开终端、收发文件。</p>
+        <strong class="app-featured-headline" data-zh="为手机触控优化的远程桌面" data-en="Remote desktop designed for touch" data-ja="スマホのタッチ操作に最適化したリモートデスクトップ" data-ko="스마트폰 터치에 최적화된 원격 데스크톱">为手机触控优化的远程桌面</strong>
+        <p class="app-featured-desc" data-zh="窗口适配手机屏幕，减少来回缩放。长按时，放大镜会出现在指尖上方，选字更准。" data-en="Windows fit your phone screen so you spend less time zooming. Touch and hold to see a magnified view above your fingertip and select text precisely." data-ja="ウインドウがスマホの画面に収まり、何度も拡大・縮小する手間が減ります。長押しすると指先の上に拡大鏡が現れ、文字を正確に選べます。" data-ko="창이 스마트폰 화면에 맞춰져 자주 확대하거나 축소할 필요가 없습니다. 길게 누르면 손가락 위에 돋보기가 나타나 원하는 글자를 정확히 선택할 수 있습니다.">窗口适配手机屏幕，减少来回缩放。长按时，放大镜会出现在指尖上方，选字更准。</p>
         <div class="app-featured-tags">
           <span data-zh="扫码配对" data-en="QR Pairing" data-ja="QRコードでペアリング" data-ko="QR 코드 페어링">扫码配对</span>
           <span data-zh="窗口聚焦" data-en="Window Focus" data-ja="ウインドウにフォーカス" data-ko="창 집중 모드">窗口聚焦</span>
@@ -1306,7 +1329,7 @@ html.light .theme-icon-sun { display: block; }
     </a>
     <a class="app-featured" href="https://www.lifedever.com/PasteMemo/" target="_blank" style="animation-delay:0.4s">
       <div class="app-featured-left">
-        <img class="app-featured-icon" src="https://www.lifedever.com/PasteMemo/logo.svg" alt="PasteMemo">
+        <img class="app-featured-icon" src="images/apps/pastememo.svg" width="72" height="72" alt="PasteMemo">
         <div class="app-featured-info">
           <div class="app-featured-top">
             <span class="app-featured-name">PasteMemo</span>
@@ -1336,7 +1359,7 @@ html.light .theme-icon-sun { display: block; }
     </div>
     <div class="proj-grid">
       <a class="proj-item" href="https://www.lifedever.com/markify/" target="_blank">
-        <img class="proj-icon" src="https://www.lifedever.com/markify/assets/favicon-256.png" width="56" height="56" alt="">
+        <img class="proj-icon" src="images/apps/markify.png" width="56" height="56" alt="">
         <div class="proj-body">
           <div class="proj-top">
             <span class="proj-name">Markify</span>
@@ -1347,7 +1370,7 @@ html.light .theme-icon-sun { display: block; }
         </div>
       </a>
       <a class="proj-item" href="https://github.com/lifedever/NetTick" target="_blank">
-        <img class="proj-icon" src="https://cdn.jsdelivr.net/gh/lifedever/NetTick@main/assets/appicon.svg" alt="NetTick">
+        <img class="proj-icon" src="images/apps/nettick.svg" width="56" height="56" alt="NetTick">
         <div class="proj-body">
           <div class="proj-top">
             <span class="proj-name">NetTick</span>
@@ -1357,7 +1380,7 @@ html.light .theme-icon-sun { display: block; }
         </div>
       </a>
       <a class="proj-item" href="https://github.com/lifedever/VoiceTap" target="_blank">
-        <img class="proj-icon" src="https://cdn.jsdelivr.net/gh/lifedever/VoiceTap@main/Resources/logo.svg" alt="VoiceTap">
+        <img class="proj-icon" src="images/apps/voicetap.svg" width="56" height="56" alt="VoiceTap">
         <div class="proj-body">
           <div class="proj-top">
             <span class="proj-name">VoiceTap</span>
@@ -1447,7 +1470,7 @@ html.light .theme-icon-sun { display: block; }
         </div>
       </a>
       <a class="proj-item" href="https://github.com/lifedever/file-lens" target="_blank">
-        <img class="proj-icon" src="https://cdn.jsdelivr.net/gh/lifedever/file-lens@main/logo.svg" alt="file-lens">
+        <img class="proj-icon" src="images/apps/file-lens.svg" width="56" height="56" alt="file-lens">
         <div class="proj-body">
           <div class="proj-top">
             <span class="proj-name">file-lens</span>
@@ -1474,7 +1497,7 @@ html.light .theme-icon-sun { display: block; }
           <svg viewBox="0 0 1024 1024" fill="#07c160"><path d="M1024 619.52c0-143.36-138.24-256-307.2-256s-307.2 112.64-307.2 256 138.24 256 307.2 256c30.72 0 61.44-5.12 92.16-10.24l97.28 51.2-25.6-76.8c87.04-51.2 143.36-128 143.36-220.16z m-414.72-40.96c-30.72 0-51.2-20.48-51.2-51.2s20.48-51.2 51.2-51.2 51.2 20.48 51.2 51.2c0 25.6-25.6 51.2-51.2 51.2z m209.92 0c-30.72 0-51.2-20.48-51.2-51.2s20.48-51.2 51.2-51.2 51.2 20.48 51.2 51.2c0 25.6-25.6 51.2-51.2 51.2z" /><path d="M358.4 609.28c0-158.72 153.6-286.72 348.16-286.72h15.36c-40.96-133.12-179.2-235.52-353.28-235.52-204.8 0-368.64 138.24-368.64 307.2 0 107.52 66.56 204.8 168.96 256l-30.72 92.16L256 686.08c35.84 10.24 71.68 15.36 112.64 15.36h10.24c-15.36-30.72-20.48-61.44-20.48-92.16z m138.24-414.72c35.84 0 66.56 30.72 66.56 66.56s-30.72 66.56-66.56 66.56C460.8 322.56 430.08 291.84 430.08 256S460.8 194.56 496.64 194.56zM245.76 322.56c-35.84 0-61.44-30.72-61.44-66.56s30.72-66.56 66.56-66.56 61.44 30.72 61.44 66.56-30.72 66.56-66.56 66.56z" /></svg>
         </div>
         <div class="pay-name" data-zh="微信支付" data-en="WeChat Pay" data-ja="WeChat Pay" data-ko="WeChat Pay">微信支付</div>
-        <img src="images/wechat-pay.jpeg" alt="WeChat Pay QR">
+        <img loading="lazy" width="828" height="1124" src="images/wechat-pay.jpeg" alt="WeChat Pay QR">
         <div class="pay-hint" data-zh="打开微信扫一扫" data-en="Scan with WeChat" data-ja="WeChatでスキャン" data-ko="WeChat으로 스캔">打开微信扫一扫</div>
       </div>
       <!-- Alipay -->
@@ -1483,7 +1506,7 @@ html.light .theme-icon-sun { display: block; }
           <svg viewBox="0 0 1024 1024" fill="#1677ff"><path d="M1024.0512 701.0304V196.864A196.9664 196.9664 0 0 0 827.136 0H196.864A196.9664 196.9664 0 0 0 0 196.864v630.272A196.9152 196.9152 0 0 0 196.864 1024h630.272a197.12 197.12 0 0 0 193.8432-162.0992c-52.224-22.6304-278.528-120.32-396.4416-176.64-89.7024 108.6976-183.7056 173.9264-325.3248 173.9264s-236.1856-87.2448-224.8192-194.048c7.4752-70.0416 55.552-184.576 264.2944-164.9664 110.08 10.3424 160.4096 30.8736 250.1632 60.5184 23.1936-42.5984 42.496-89.4464 57.1392-139.264H248.064v-39.424h196.9152V311.1424H204.8V267.776h240.128V165.632s2.1504-15.9744 19.8144-15.9744h98.4576V267.776h256v43.4176h-256V381.952h208.8448a805.9904 805.9904 0 0 1-84.8384 212.6848c60.672 22.016 336.7936 106.3936 336.7936 106.3936zM283.5456 791.6032c-149.6576 0-173.312-94.464-165.376-133.9392 7.8336-39.3216 51.2-90.624 134.4-90.624 95.5904 0 181.248 24.4736 284.0576 74.5472-72.192 94.0032-160.9216 150.016-253.0816 150.016z"/></svg>
         </div>
         <div class="pay-name" data-zh="支付宝" data-en="Alipay" data-ja="Alipay" data-ko="Alipay">支付宝</div>
-        <img src="images/alipay.jpeg" alt="Alipay QR">
+        <img loading="lazy" width="1708" height="2560" src="images/alipay.jpeg" alt="Alipay QR">
         <div class="pay-hint" data-zh="打开支付宝扫一扫" data-en="Scan with Alipay" data-ja="Alipayでスキャン" data-ko="Alipay로 스캔">打开支付宝扫一扫</div>
       </div>
       <!-- PayPal -->
@@ -1541,7 +1564,7 @@ html.light .theme-icon-sun { display: block; }
         <span class="sponsor-person-name">**杰</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/03/20260320-224332.jpg" alt="等到放晴的那天"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/03/20260320-224332.jpg" alt="等到放晴的那天"></div>
         <span class="sponsor-person-name">等到放晴的那天</span>
       </div>
       <div class="sponsor-person">
@@ -1557,39 +1580,39 @@ html.light .theme-icon-sun { display: block; }
         <span class="sponsor-person-name">W*g</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-162332.jpg" alt="Adam"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-162332.jpg" alt="Adam"></div>
         <span class="sponsor-person-name">Adam</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-162702.jpg" alt="Wcowin"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-162702.jpg" alt="Wcowin"></div>
         <span class="sponsor-person-name">Wcowin</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-171149.jpg" alt="王*"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-171149.jpg" alt="王*"></div>
         <span class="sponsor-person-name">王*</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-171240.jpg" alt="没必要"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-171240.jpg" alt="没必要"></div>
         <span class="sponsor-person-name">没必要</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-171608.jpg" alt="elitk"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-171608.jpg" alt="elitk"></div>
         <span class="sponsor-person-name">elitk</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-174009.jpg" alt="宋*"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-174009.jpg" alt="宋*"></div>
         <span class="sponsor-person-name">宋*</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-174116.jpg" alt="薇少"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-174116.jpg" alt="薇少"></div>
         <span class="sponsor-person-name">薇少</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-174958.jpg" alt="G."></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-174958.jpg" alt="G."></div>
         <span class="sponsor-person-name">G.</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-175054.jpg" alt="邱*"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260401-175054.jpg" alt="邱*"></div>
         <span class="sponsor-person-name">邱*</span>
       </div>
       <div class="sponsor-person">
@@ -1597,15 +1620,15 @@ html.light .theme-icon-sun { display: block; }
         <span class="sponsor-person-name">**龙</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260403-162735.png" alt="vanDec"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260403-162735.png" alt="vanDec"></div>
         <span class="sponsor-person-name">vanDec</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260411-210615.jpg" alt="熊孩纸肉身"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260411-210615.jpg" alt="熊孩纸肉身"></div>
         <span class="sponsor-person-name">熊孩纸肉身</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260415-104923.jpg" alt="Derek"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260415-104923.jpg" alt="Derek"></div>
         <span class="sponsor-person-name">Derek</span>
       </div>
       <div class="sponsor-person">
@@ -1613,23 +1636,23 @@ html.light .theme-icon-sun { display: block; }
         <span class="sponsor-person-name">M*s</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260420-182035.jpg" alt="呃呃"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260420-182035.jpg" alt="呃呃"></div>
         <span class="sponsor-person-name">呃呃</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260422-153151-1.jpg" alt="小*宋"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260422-153151-1.jpg" alt="小*宋"></div>
         <span class="sponsor-person-name">小*宋</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260422-153151-2.jpg" alt="李*伟"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260422-153151-2.jpg" alt="李*伟"></div>
         <span class="sponsor-person-name">李*伟</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260422-153622.jpg" alt="*马"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260422-153622.jpg" alt="*马"></div>
         <span class="sponsor-person-name">*马</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260422-160103-1.jpg" alt="维客笔记"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260422-160103-1.jpg" alt="维客笔记"></div>
         <span class="media-tag">
           <svg viewBox="0 0 24 24"><path d="M8.691 2C4.768 2 1.5 4.582 1.5 7.828c0 1.758.96 3.349 2.513 4.454-.21.762-.533 1.95-.546 2.015-.017.083-.042.186-.042.266 0 .146.106.266.267.266.063 0 .113-.023.177-.063l1.895-1.094c.712.21 1.467.336 2.253.336.18 0 .359-.013.534-.026-.11-.38-.174-.78-.174-1.19 0-3.038 2.943-5.493 6.574-5.493.22 0 .435.018.647.04C14.565 4.15 11.92 2 8.691 2zm-3.33 3.516c.46 0 .831.37.831.83 0 .46-.37.832-.83.832-.46 0-.832-.372-.832-.832 0-.46.372-.83.832-.83zm5.326 0c.46 0 .83.37.83.83 0 .46-.37.832-.83.832-.46 0-.832-.372-.832-.832 0-.46.372-.83.832-.83zm3.955 2.69c-3.223 0-5.848 2.188-5.848 4.883 0 2.696 2.625 4.883 5.848 4.883.673 0 1.318-.1 1.922-.28l1.644.897a.206.206 0 0 0 .145.05c.135 0 .242-.107.242-.242 0-.06-.025-.12-.038-.18-.01-.046-.275-.997-.448-1.634 1.303-.937 2.133-2.258 2.133-3.734 0-2.615-2.448-4.643-5.6-4.643zm-1.928 2.094c.383 0 .693.31.693.693 0 .383-.31.693-.693.693-.383 0-.693-.31-.693-.693 0-.383.31-.693.693-.693zm4.015 0c.383 0 .693.31.693.693 0 .383-.31.693-.693.693-.383 0-.693-.31-.693-.693 0-.383.31-.693.693-.693z"/></svg>
           公众号
@@ -1637,7 +1660,7 @@ html.light .theme-icon-sun { display: block; }
         <span class="sponsor-person-name">维客笔记</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260422-160103-2.jpg" alt="APP喵"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/04/20260422-160103-2.jpg" alt="APP喵"></div>
         <span class="media-tag">
           <svg viewBox="0 0 24 24"><path d="M8.691 2C4.768 2 1.5 4.582 1.5 7.828c0 1.758.96 3.349 2.513 4.454-.21.762-.533 1.95-.546 2.015-.017.083-.042.186-.042.266 0 .146.106.266.267.266.063 0 .113-.023.177-.063l1.895-1.094c.712.21 1.467.336 2.253.336.18 0 .359-.013.534-.026-.11-.38-.174-.78-.174-1.19 0-3.038 2.943-5.493 6.574-5.493.22 0 .435.018.647.04C14.565 4.15 11.92 2 8.691 2zm-3.33 3.516c.46 0 .831.37.831.83 0 .46-.37.832-.83.832-.46 0-.832-.372-.832-.832 0-.46.372-.83.832-.83zm5.326 0c.46 0 .83.37.83.83 0 .46-.37.832-.83.832-.46 0-.832-.372-.832-.832 0-.46.372-.83.832-.83zm3.955 2.69c-3.223 0-5.848 2.188-5.848 4.883 0 2.696 2.625 4.883 5.848 4.883.673 0 1.318-.1 1.922-.28l1.644.897a.206.206 0 0 0 .145.05c.135 0 .242-.107.242-.242 0-.06-.025-.12-.038-.18-.01-.046-.275-.997-.448-1.634 1.303-.937 2.133-2.258 2.133-3.734 0-2.615-2.448-4.643-5.6-4.643zm-1.928 2.094c.383 0 .693.31.693.693 0 .383-.31.693-.693.693-.383 0-.693-.31-.693-.693 0-.383.31-.693.693-.693zm4.015 0c.383 0 .693.31.693.693 0 .383-.31.693-.693.693-.383 0-.693-.31-.693-.693 0-.383.31-.693.693-.693z"/></svg>
           公众号
@@ -1645,7 +1668,7 @@ html.light .theme-icon-sun { display: block; }
         <span class="sponsor-person-name">APP喵</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/05/20260507-231756.jpg" alt="三黄工作室"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/it/2026/05/20260507-231756.jpg" alt="三黄工作室"></div>
         <span class="media-tag">
           <svg viewBox="0 0 24 24"><path d="M8.691 2C4.768 2 1.5 4.582 1.5 7.828c0 1.758.96 3.349 2.513 4.454-.21.762-.533 1.95-.546 2.015-.017.083-.042.186-.042.266 0 .146.106.266.267.266.063 0 .113-.023.177-.063l1.895-1.094c.712.21 1.467.336 2.253.336.18 0 .359-.013.534-.026-.11-.38-.174-.78-.174-1.19 0-3.038 2.943-5.493 6.574-5.493.22 0 .435.018.647.04C14.565 4.15 11.92 2 8.691 2zm-3.33 3.516c.46 0 .831.37.831.83 0 .46-.37.832-.83.832-.46 0-.832-.372-.832-.832 0-.46.372-.83.832-.83zm5.326 0c.46 0 .83.37.83.83 0 .46-.37.832-.83.832-.46 0-.832-.372-.832-.832 0-.46.372-.83.832-.83zm3.955 2.69c-3.223 0-5.848 2.188-5.848 4.883 0 2.696 2.625 4.883 5.848 4.883.673 0 1.318-.1 1.922-.28l1.644.897a.206.206 0 0 0 .145.05c.135 0 .242-.107.242-.242 0-.06-.025-.12-.038-.18-.01-.046-.275-.997-.448-1.634 1.303-.937 2.133-2.258 2.133-3.734 0-2.615-2.448-4.643-5.6-4.643zm-1.928 2.094c.383 0 .693.31.693.693 0 .383-.31.693-.693.693-.383 0-.693-.31-.693-.693 0-.383.31-.693.693-.693zm4.015 0c.383 0 .693.31.693.693 0 .383-.31.693-.693.693-.383 0-.693-.31-.693-.693 0-.383.31-.693.693-.693z"/></svg>
           公众号
@@ -1657,7 +1680,7 @@ html.light .theme-icon-sun { display: block; }
         <span class="sponsor-person-name">*i</span>
       </div>
       <div class="sponsor-person">
-        <div class="sponsor-avatar"><img src="https://cdn.jsdelivr.net/gh/lifedever/images@master/uploads/2026/07/20260731-115003.png" alt="*员"></div>
+        <div class="sponsor-avatar"><img loading="lazy" width="68" height="68" src="https://cdn.jsdelivr.net/gh/lifedever/images@master/uploads/2026/07/20260731-115003.png" alt="*员"></div>
         <span class="sponsor-person-name">*员</span>
       </div>
       <div class="sponsor-person">
@@ -1699,7 +1722,7 @@ html.light .theme-icon-sun { display: block; }
       </div>
       <div class="wechat-promo-qr">
         <div class="wechat-promo-qr-frame">
-          <img src="images/jianshuzhi-qrcode.jpg" alt="简数志公众号二维码">
+          <img loading="lazy" width="860" height="860" src="images/jianshuzhi-qrcode.jpg" alt="简数志公众号二维码">
         </div>
         <div class="wechat-promo-qr-hint">
           <svg viewBox="0 0 24 24"><path d="M8.691 2C4.768 2 1.5 4.582 1.5 7.828c0 1.758.96 3.349 2.513 4.454-.21.762-.533 1.95-.546 2.015-.017.083-.042.186-.042.266 0 .146.106.266.267.266.063 0 .113-.023.177-.063l1.895-1.094c.712.21 1.467.336 2.253.336.18 0 .359-.013.534-.026-.11-.38-.174-.78-.174-1.19 0-3.038 2.943-5.493 6.574-5.493.22 0 .435.018.647.04C14.565 4.15 11.92 2 8.691 2zm-3.33 3.516c.46 0 .831.37.831.83 0 .46-.37.832-.83.832-.46 0-.832-.372-.832-.832 0-.46.372-.83.832-.83zm5.326 0c.46 0 .83.37.83.83 0 .46-.37.832-.83.832-.46 0-.832-.372-.832-.832 0-.46.372-.83.832-.83zm3.955 2.69c-3.223 0-5.848 2.188-5.848 4.883 0 2.696 2.625 4.883 5.848 4.883.673 0 1.318-.1 1.922-.28l1.644.897a.206.206 0 0 0 .145.05c.135 0 .242-.107.242-.242 0-.06-.025-.12-.038-.18-.01-.046-.275-.997-.448-1.634 1.303-.937 2.133-2.258 2.133-3.734 0-2.615-2.448-4.643-5.6-4.643zm-1.928 2.094c.383 0 .693.31.693.693 0 .383-.31.693-.693.693-.383 0-.693-.31-.693-.693 0-.383.31-.693.693-.693zm4.015 0c.383 0 .693.31.693.693 0 .383-.31.693-.693.693-.383 0-.693-.31-.693-.693 0-.383.31-.693.693-.693z"/></svg>
@@ -1715,7 +1738,7 @@ html.light .theme-icon-sun { display: block; }
       <a href="mailto:lifedever@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
     </div>
     <div class="visitor-badge">
-      <img src="https://visitor-badge.laobi.icu/badge?page_id=lifedever.sponsor&left_color=%23555&right_color=%23b8860b&left_text=visitors" alt="visitors">
+      <img data-src="https://visitor-badge.laobi.icu/badge?page_id=lifedever.sponsor&left_color=%23555&right_color=%23b8860b&left_text=visitors" alt="visitors">
     </div>
     <p>&copy; 2026 Lifedever &middot; <a href="https://github.com/lifedever" target="_blank">github.com/lifedever</a></p>
   </footer>
@@ -1780,6 +1803,18 @@ if (saved) {
 document.addEventListener('click', e => {
   const dd = document.getElementById('langDropdown');
   if (!dd.contains(e.target)) dd.classList.remove('open');
+});
+
+// Keep analytics and the visit counter off the critical rendering path.
+window.addEventListener('load', () => {
+  const counter = document.querySelector('.visitor-badge img');
+  counter.src = counter.dataset.src;
+
+  const analytics = document.createElement('script');
+  analytics.id = 'LA_COLLECT';
+  analytics.src = 'https://sdk.51.la/js-sdk-pro.min.js';
+  analytics.onload = () => LA.init({id:"3PObbGGP6dQS2ByX",ck:"3PObbGGP6dQS2ByX",autoTrack:true});
+  document.head.append(analytics);
 });
 
 // Live star counts with localStorage cache
